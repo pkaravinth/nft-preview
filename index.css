@@ -1,0 +1,84 @@
+  body {
+      font-family: 'Arial', sans-serif;
+      background-color: hsl(217, 54%, 11%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background-color: hsl(216, 50%, 16%);
+      border-radius: 15px;
+      padding: 20px;
+      max-width: 300px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+      color: hsl(215, 51%, 70%);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      color: white;
+      margin: 0 0 15px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      margin: 0 0 20px;
+      line-height: 1.4;
+    }
+
+    /* ===== Price & Time Row ===== */
+    .card-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+    }
+
+    .eth {
+      color: hsl(178, 100%, 50%);
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .time {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* ===== Creator Row ===== */
+    .creator {
+      display: flex;
+      align-items: center;
+      border-top: 1px solid hsl(215, 32%, 27%);
+      padding-top: 15px;
+      gap: 10px;
+    }
+
+    .creator img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid white;
+    }
+
+    .creator span {
+      font-size: 0.9rem;
+    }
+
+    .creator strong {
+      color: white;
+      font-weight: normal;
+    }
